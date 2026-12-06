@@ -106,3 +106,17 @@ Bug reports and suggestions are welcome through GitHub Issues. Please include yo
 **PlanetTzero** — Indie Game Development & Tools
 
 Created during the development of MZero3D as a practical solution for importing motion-capture animations into existing Blender characters.
+
+About PlanetTzero
+
+This tool was originally developed to improve the motion capture workflow for MZero3D, a game development toolkit designed to make 3D game creation more accessible.
+
+If you find this add-on useful, consider checking out my other projects or supporting my development work.
+
+ MZero3D – Create your own 3D games.
+
+ Ko-fi – Support independent development. https://ko-fi.com/s/386ade20cc
+
+YouTube – Tutorials, development updates and showcases. https://www.youtube.com/@PlanetTzero
+
+If this tool helped you, consider leaving a ⭐ on GitHub!
