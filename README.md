@@ -15,6 +15,13 @@ FBX animations often use quaternion rotation channels, while existing Blender ch
 
 This add-on converts the animation instead of requiring a permanent switch to quaternion rotations. It was originally developed for an RGBMoCap and MakeHuman workflow.
 
+## Demonstration
+
+
+https://github.com/user-attachments/assets/2c0440ed-a844-4bb9-90ad-7a5804e8d4ca
+
+
+
 ## Features
 
 - Transfer an active FBX Action to a compatible target armature.
